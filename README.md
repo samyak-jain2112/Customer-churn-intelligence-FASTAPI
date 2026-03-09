@@ -1,6 +1,6 @@
 # 📉 Customer Churn Intelligence System
 
-An end-to-end **Customer Churn Intelligence** platform that goes beyond prediction to deliver **explainable insights and actionable retention intelligence** using **Machine Learning + GenAI**, deployed via an interactive **Streamlit application**.
+An end-to-end **Customer Churn Intelligence** platform that goes beyond prediction to deliver **explainable insights and actionable retention intelligence** using **Machine Learning + GenAI**, powered by a **FastAPI backend** and an interactive **Streamlit frontend**.
 
 This project demonstrates how churn models can be transformed into **decision-support systems** rather than isolated predictive notebooks.
 
