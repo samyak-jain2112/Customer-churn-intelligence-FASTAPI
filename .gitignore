@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+artifacts/
+.venv/
+data/
+notebooks/
+SQL/
