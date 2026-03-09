@@ -143,8 +143,16 @@ A GenAI layer converts structured churn signals into:
 
 ---
 
-### 7️⃣ Streamlit Intelligence Dashboard
-The Streamlit application provides:
+### 7️⃣ FastAPI Backend Architecture
+A dedicated, high-performance REST API built with FastAPI that:
+- **Decouples** the user interface from heavy ML and GenAI inference
+- **Validates** incoming frontend requests securely using Pydantic models
+- **Scales** independently of the Streamlit dashboard via a `POST /predict` endpoint
+
+---
+
+### 8️⃣ Streamlit Frontend Dashboard
+The interactive user-facing application providing:
 - Real-time customer input  
 - Churn probability prediction  
 - Risk categorization (Low / Medium / High)  
